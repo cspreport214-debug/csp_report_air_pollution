@@ -8,10 +8,10 @@ document.querySelectorAll(".nav-logo-img, .hero-logo-img, .footer-logo-img").for
 });
 
 const teamMembers = [
-  { name: "CH.Uday Teja Reddy", role: "Field Survey & Data" },
-  { name: "D.Vamsi Krishna", role: "Community Outreach" },
-  { name: "D.Penchala Reddy", role: "Research & Analysis" },
-  { name: "D.Chandu", role: "Web & Documentation" }
+  { name: "CH.Uday Teja Reddy", role: "24JNA05158" },
+  { name: "D.Vamsi Krishna", role: "24JNA05210" },
+  { name: "D.Penchala Reddy", role: "24JNA05211" },
+  { name: "D.Chandu", role: "24JNA05197" }
 ];
 
 const insightsTopics = [
