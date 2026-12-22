@@ -1,7 +1,7 @@
 // =========================================
 // 1. LOGO & PROJECT DATA
 // =========================================
-const logoPath = "logo.jpg";
+const logoPath = "images/logo.jpg";
 
 document.querySelectorAll(".nav-logo-img, .hero-logo-img, .footer-logo-img").forEach((img) => {
   img.src = logoPath;
@@ -35,27 +35,27 @@ const galleryPhotos = [
   {
     title: "Awareness session in kovur",
     desc: "Sharing an air pollution awareness poster with a local resident · 21 Oct 2026",
-    img: "photo1.jpg"
+    img: "images/photo1.jpg"
   },
   {
     title: "Observing industries",
     desc: "Our team near the chimneys, kovur · 11 Oct 2026",
-    img: "photo2.jpg"
+    img: "images/photo2.jpg"
   },
   {
     title: "kalyani industies",
     desc: "Team with plant staff at the main gate · 21 Oct 2026",
-    img: "photo3.jpg"
+    img: "images/photo3.jpg"
   },
   {
     title: "Smoke from power plant ",
     desc: " emissions observed during our survey · 23 Oct 2026",
-    img: "photo4.jpg"
+    img: "images/photo4.jpg"
   },
   {
     title: "Project discussion at college",
     desc: "Our team  at kalyani industries",
-    img: "photo5.jpg"
+    img: "images/photo5.jpg"
   }
 ];
 
