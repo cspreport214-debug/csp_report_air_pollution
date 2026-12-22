@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Air Pollution – CSP Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo-link" id="logoBtn" title="Back to Home">
+        <img src="images/logo.jpg" alt="SVCE College Logo" class="nav-logo-img" />
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" data-section="home" class="nav-btn active">Home</a>
+        <a href="#team" data-section="team" class="nav-btn">Our Team</a>
+        <a href="#about" data-section="about" class="nav-btn">About</a>
+        <a href="#insights" data-section="insights" class="nav-btn">Insights</a>
+        <a href="#progress" data-section="progress" class="nav-btn">Progress</a>
+        <a href="#gallery" data-section="gallery" class="nav-btn">Gallery</a>
+        <a href="#conclusion" data-section="conclusion" class="nav-btn">Conclusion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="page-section active">
+      <div class="hero">
+        <!-- Decorative Sunset & Factory Illustration -->
+        <div class="sun"></div>
+        <div class="smoke s1"></div>
+        <div class="smoke s2"></div>
+        <div class="smoke s3"></div>
+
+        <div class="skyline">
+          <div class="bldg b-left-1"></div>
+          <div class="bldg b-left-2"></div>
+          <div class="factory">
+            <div class="chimney c1"></div>
+            <div class="chimney c2"></div>
+            <div class="chimney c3"></div>
+            <div class="windows">
+              <span></span><span></span>
+              <span></span><span></span>
+              <span></span><span></span>
+            </div>
+          </div>
+          <div class="bldg b-mid"></div>
+          <div class="bldg b-right-1"></div>
+          <div class="bldg b-right-2"></div>
+          <div class="bldg b-right-3"></div>
+        </div>
+        <div class="ground"></div>
+
+        <div class="hero-content">
+          <img src="images/logo.jpg" alt="Sree Venkateswara College of Engineering Logo" class="hero-logo-img" />
+          <h2 class="college-name">SREE VENKATESWARA COLLEGE OF ENGINEERING</h2>
+          <p class="subtitle-top">B.Tech · Community Service Project (CSP)</p>
+          <h1 class="main-title"><span>🌫️</span> Air Pollution</h1>
+          <p class="hero-desc">
+            Understanding where polluted air comes from, what it does to our health, and how we can breathe cleaner.
+          </p>
+          <button class="btn-primary action-jump" data-target="about">About the project →</button>
+        </div>
+      </div>
+
+      <div class="explore-section dark-section">
+        <div class="container">
+          <h2 class="gradient-heading teal-pink">Explore our project</h2>
+          <div class="heading-bar"></div>
+          <div class="card-grid">
+            <div class="card action-jump" data-target="team">
+              <div class="card-icon">👥</div>
+              <h3>Our Team</h3>
+              <p>Meet the 4 members behind the project.</p>
+              <span class="card-link">Open →</span>
+            </div>
+            <div class="card action-jump" data-target="about">
+              <div class="card-icon">📘</div>
+              <h3>About</h3>
+              <p>What the project is and why we did it.</p>
+              <span class="card-link">Open →</span>
+            </div>
+            <div class="card action-jump" data-target="insights">
+              <div class="card-icon">💡</div>
+              <h3>Insights</h3>
+              <p>Key facts we learned about air pollution.</p>
+              <span class="card-link">Open →</span>
+            </div>
+            <div class="card action-jump" data-target="progress">
+              <div class="card-icon">📅</div>
+              <h3>Progress</h3>
+              <p>Our 8-week journey, week by week.</p>
+              <span class="card-link">Open →</span>
+            </div>
+            <div class="card action-jump" data-target="gallery">
+              <div class="card-icon">🖼️</div>
+              <h3>Gallery</h3>
+              <p>Photos from our project.</p>
+              <span class="card-link">Open →</span>
+            </div>
+            <div class="card action-jump" data-target="conclusion">
+              <div class="card-icon">✅</div>
+              <h3>Conclusion</h3>
+              <p>What we achieved and learned.</p>
+              <span class="card-link">Open →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR TEAM SECTION -->
+    <section id="team" class="page-section dark-section">
+      <div class="container">
+        <h2 class="gradient-heading teal-pink">Our Team</h2>
+        <div class="heading-bar"></div>
+        <p class="section-subtitle">Meet the 4 members behind the Air Pollution CSP Project.</p>
+        <div class="card-grid" id="teamGrid"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT THE PROJECT SECTION -->
+    <section id="about" class="page-section dark-section">
+      <div class="container">
+        <h2 class="gradient-heading teal-pink">About the Project</h2>
+        <div class="heading-bar"></div>
+        <p class="section-subtitle about-intro">
+          Air pollution is one of the biggest environmental and public-health challenges today. Our CSP project studies the problem in our community and spreads awareness about it.
+        </p>
+
+        <div class="about-grid">
+          <div class="about-card border-teal action-jump" data-target="insights">
+            <div class="about-icon icon-teal">🎯</div>
+            <h3>Objective</h3>
+            <p>Identify the main sources of air pollution around us and help people understand its effects.</p>
+          </div>
+          <div class="about-card border-orange action-jump" data-target="progress">
+            <div class="about-icon icon-orange">🔍</div>
+            <h3>What we did</h3>
+            <p>Observed the area, collected information, spoke to residents and analysed the findings.</p>
+          </div>
+          <div class="about-card border-pink action-jump" data-target="conclusion">
+            <div class="about-icon icon-pink">📣</div>
+            <h3>Outcome</h3>
+            <p>Community awareness and simple, practical steps to reduce pollution.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSIGHTS SECTION -->
+    <section id="insights" class="page-section dark-section">
+      <div class="container">
+        <h2 class="gradient-heading">Insights</h2>
+        <div class="heading-bar"></div>
+        <p class="section-subtitle">Key things we learned about air pollution.</p>
+
+        <div class="stats-grid" id="statsGrid">
+          <div class="stat-card">
+            <div class="stat-num" data-target="7">0</div>
+            <p>million deaths a year (WHO est.)</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="99" data-suffix="%">0</div>
+            <p>of people breathe polluted air</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="4">0</div>
+            <p>team members, 1 mission</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="8">0</div>
+            <p>weeks of work</p>
+          </div>
+        </div>
+
+        <div class="aqi-box">
+          <h3>Air Quality Index scale</h3>
+          <div class="aqi-scale" id="aqiScale">
+            <span class="aqi-pill good" data-info="0–50: Minimal impact on health.">Good</span>
+            <span class="aqi-arrow">→</span>
+            <span class="aqi-pill satisfactory" data-info="51–100: Minor breathing discomfort to sensitive people.">Satisfactory</span>
+            <span class="aqi-arrow">→</span>
+            <span class="aqi-pill moderate" data-info="101–200: Discomfort to people with lung or heart disease.">Moderate</span>
+            <span class="aqi-arrow">→</span>
+            <span class="aqi-pill poor" data-info="201–300: Breathing discomfort to most people on prolonged exposure.">Poor</span>
+            <span class="aqi-arrow">→</span>
+            <span class="aqi-pill very-poor" data-info="301–400: Respiratory illness on prolonged exposure.">Very Poor</span>
+            <span class="aqi-arrow">→</span>
+            <span class="aqi-pill severe" data-info="401–500: Affects healthy people and seriously impacts those with existing diseases.">Severe</span>
+          </div>
+          <p class="aqi-note" id="aqiNote">Click any AQI level above to see its health impact.</p>
+        </div>
+
+        <div class="card-grid" id="insightsGrid"></div>
+      </div>
+    </section>
+
+    <!-- PROGRESS SECTION -->
+    <section id="progress" class="page-section dark-section">
+      <div class="container">
+        <h2 class="gradient-heading">Progress</h2>
+        <div class="heading-bar"></div>
+        <p class="section-subtitle">Our 8-week journey, week by week.</p>
+        <div class="timeline" id="progressTimeline"></div>
+      </div>
+    </section>
+
+    <!-- GALLERY / PHOTOS SECTION -->
+    <section id="gallery" class="page-section dark-section">
+      <div class="container">
+        <h2 class="gradient-heading">Gallery</h2>
+        <div class="heading-bar"></div>
+        <p class="section-subtitle">
+          Moments from our field visits and awareness activities in Kovur. Tap a photo to enlarge it.
+        </p>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- CONCLUSION SECTION -->
+    <section id="conclusion" class="page-section dark-section">
+      <div class="container">
+        <h2 class="gradient-heading">Conclusion</h2>
+        <div class="heading-bar"></div>
+        <p class="section-subtitle">What we achieved and learned.</p>
+        <div class="about-grid" id="conclusionGrid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox Modal for Gallery Photos -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+      <img id="lightboxImg" src="" alt="Enlarged project photo" />
+      <h3 id="lightboxTitle"></h3>
+      <p id="lightboxDesc"></p>
+      <div class="lightbox-controls">
+        <button id="prevPhoto">← Previous</button>
+        <button id="nextPhoto">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer-gradient">
+    <img src="images/logo.jpg" alt="SVCN College Logo" class="footer-logo-img" />
+    <p class="footer-college">SREE VENKATESWARA COLLEGE OF ENGINEERING</p>
+    <p class="footer-team">Team "Air Pollution" · CSP Project</p>
+    <div class="footer-links">
+      <a href="#home" data-section="home" class="footer-btn">Home</a>
+      <a href="#team" data-section="team" class="footer-btn">Our Team</a>
+      <a href="#about" data-section="about" class="footer-btn">About</a>
+      <a href="#insights" data-section="insights" class="footer-btn">Insights</a>
+      <a href="#progress" data-section="progress" class="footer-btn">Progress</a>
+      <a href="#gallery" data-section="gallery" class="footer-btn">Gallery</a>
+      <a href="#conclusion" data-section="conclusion" class="footer-btn">Conclusion</a>
+    </div>
+    <p class="copyright">© 2026 Air Pollution CSP Team</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
